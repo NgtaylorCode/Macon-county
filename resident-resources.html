@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resident Resources | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .residents-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(27, 42, 74, 0.70),
+                    rgba(27, 42, 74, 0.70)
+                ),
+                url("images/departments-mountains.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .residents-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .residents-hero h2 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: white;
+        }
+
+        .residents-hero p:last-child {
+            max-width: 650px;
+        }
+
+        .residents-intro {
+            padding: 65px 30px;
+        }
+
+        .residents-intro .content-layout {
+            max-width: 1050px;
+            margin: auto;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .residents-intro h3 {
+            color: #1B2A4A;
+            margin-top: 28px;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 650px) {
+            .residents-hero {
+                min-height: 270px;
+            }
+
+            .residents-hero h2 {
+                font-size: 30px;
+            }
+
+            .residents-intro {
+                padding: 45px 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header"
+        style="background-color: #1B2A4A; color: white;">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+            <div>
+                <h1>MACON COUNTY</h1>
+                <p>NORTH CAROLINA</p>
+            </div>
+
+        </a>
+
+    </div>
+
+    <!-- NAVIGATION -->
+
+<nav class="main-nav"
+     aria-label="Main navigation"
+     style="background-color: #14213D;">
+
+    <a href="index.html">Home</a>
+
+    <!-- GOVERNMENT DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="government.html">Government</a>
+
+        <div class="dropdown-menu">
+            <a href="government.html">Government Home</a>
+            <a href="county-overview.html">County Overview</a>
+            <a href="meetings.html">Meetings</a>
+            <a href="public-records.html">Public Records</a>
+        </div>
+    </div>
+
+    <!-- DEPARTMENTS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="departments.html">Departments</a>
+
+        <div class="dropdown-menu">
+            <a href="departments.html">Departments Home</a>
+            <a href="county-operations.html">County Operations</a>
+        </div>
+    </div>
+
+    <!-- COUNTY SERVICES DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="services.html">County Services</a>
+
+        <div class="dropdown-menu">
+            <a href="services.html">County Services Home</a>
+            <a href="county-operations.html">County Operations</a>
+            <a href="public-records.html">Public Records</a>
+        </div>
+    </div>
+
+    <!-- RESIDENTS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="residents.html">Residents</a>
+
+        <div class="dropdown-menu">
+            <a href="residents.html">Residents Home</a>
+            <a href="resident-resources.html">Resident Resources</a>
+        </div>
+    </div>
+
+    <!-- BUSINESS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="business.html">Business</a>
+
+        <div class="dropdown-menu">
+            <a href="business.html">Business Home</a>
+            <a href="business-resources.html">Business Resources</a>
+        </div>
+    </div>
+
+</nav>
+
+</header>
+
+
+<main>
+
+    <!-- RESIDENT RESOURCES HERO -->
+
+    <section class="residents-hero">
+
+        <p class="eyebrow">MACON COUNTY</p>
+
+        <h2>Resident Resources</h2>
+
+        <p>
+            Explore community information, local resources,
+            and services available to residents.
+        </p>
+
+    </section>
+
+
+    <!-- RESIDENT RESOURCES INFORMATION -->
+
+    <section class="section residents-intro">
+
+        <div class="content-layout">
+
+            <div>
+
+                <p class="eyebrow">COMMUNITY INFORMATION</p>
+
+                <h2>Resources for Residents</h2>
+
+                <p>
+                    Macon County provides information about
+                    community safety, health services, waste
+                    management, recreation, and resources
+                    supporting local families. Residents can
+                    explore these topics to learn more about
+                    services, programs, and opportunities
+                    available throughout the county.
+                </p>
+
+
+                <h3>Public Safety</h3>
+
+                <p>
+                    Public safety resources help residents stay
+                    informed about community protection,
+                    emergency services, and preparedness.
+                    Information about safety programs and
+                    emergency response services helps
+                    individuals and families understand the
+                    resources available to them throughout
+                    Macon County.
+                </p>
+
+
+                <h3>Health Services</h3>
+
+                <p>
+                    Health services provide residents with
+                    information about local health resources,
+                    wellness programs, and available community
+                    support. Residents can explore health-related
+                    information to learn more about services that
+                    support individual and family well-being
+                    throughout the county.
+                </p>
+
+
+                <h3>Waste and Recycling</h3>
+
+                <p>
+                    Waste management and recycling resources
+                    help residents learn about proper waste
+                    disposal, recycling opportunities, and
+                    available county services. These resources
+                    provide information that encourages
+                    responsible waste practices and helps keep
+                    local communities clean.
+                </p>
+
+
+                <h3>Parks and Recreation</h3>
+
+                <p>
+                    Parks and recreation resources provide
+                    information about outdoor spaces,
+                    recreational opportunities, and community
+                    activities. Residents can explore ways to
+                    enjoy local parks, participate in
+                    recreational activities, and take advantage
+                    of outdoor opportunities throughout
+                    Macon County.
+                </p>
+
+
+                <h3>Community Resources</h3>
+
+                <p>
+                    Community resources provide information
+                    about programs, services, and support
+                    available to individuals and families.
+                    These resources help residents learn about
+                    opportunities within the community and find
+                    information that supports local families
+                    and neighborhoods.
+                </p>
+
+            </div>
+
+            <div class="side-highlight">
+
+                <h3>Resident Resources</h3>
+
+                <p>
+                    Explore community information and resources
+                    related to public safety, health and wellness,
+                    waste and recycling, parks and recreation,
+                    and support for local families.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Macon County Website Redesign Concept.
+        Created by Blue Ridge Web Design Studio.
+    </p>
+
+</footer>
+
+</body>
+</html>

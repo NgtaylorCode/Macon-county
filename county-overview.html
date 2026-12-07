@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meeting Information | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .meeting-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+            background:
+                linear-gradient(rgba(27,42,74,.72),rgba(27,42,74,.72)),
+                url("images/departments-mountains.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .meeting-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .meeting-hero h2 {
+            color: white;
+            font-size: 40px;
+            margin: 10px 0;
+        }
+
+        .meeting-hero p:last-child {
+            max-width: 650px;
+        }
+
+        .meeting-intro {
+            max-width: 1100px;
+            margin: auto;
+            padding: 65px 30px;
+        }
+
+        .meeting-highlight {
+            background: #E8EAED;
+            border-left: 5px solid #3A8063;
+            padding: 30px;
+            border-radius: 5px;
+        }
+
+        .meeting-highlight h3 {
+            color: #1B2A4A;
+            margin-bottom: 12px;
+        }
+
+        .meeting-highlight .meeting-time {
+            font-size: 23px;
+            font-weight: bold;
+            color: #3A8063;
+            margin: 10px 0;
+        }
+
+        .meeting-section {
+            background: #E8EAED;
+            padding: 60px 25px;
+        }
+
+        .meeting-grid {
+            max-width: 1050px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 25px;
+        }
+
+        .meeting-grid .info-card {
+            min-height: 285px;
+        }
+
+        .meeting-grid .card-icon {
+            font-size: 38px;
+        }
+
+        .meeting-grid .card-link {
+            display: block;
+            text-align: right;
+            color: #3A8063;
+            margin-top: auto;
+            padding-top: 20px;
+        }
+
+        .participation-section {
+            margin-top: 55px;
+        }
+
+        .participation-section h2 {
+            color: #1B2A4A;
+            font-size: 30px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        .participation-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .participation-box {
+            padding: 28px;
+            border: 1px solid #D8DDE3;
+            border-radius: 6px;
+            box-shadow: 0 3px 12px rgba(0,0,0,.05);
+        }
+
+        .participation-box h3 {
+            color: #1B2A4A;
+            margin-bottom: 12px;
+        }
+
+        .meeting-note {
+            background: #E8EAED;
+            padding: 25px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+
+        .meeting-note h3 {
+            color: #1B2A4A;
+            margin-bottom: 8px;
+        }
+
+        .meeting-welcome {
+            background: #1B2A4A;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .meeting-welcome .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .meeting-welcome h2 {
+            font-size: 28px;
+            margin: 10px 0;
+        }
+
+        .meeting-welcome p {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        @media(max-width:850px) {
+            .meeting-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+
+        @media(max-width:600px) {
+            .meeting-hero {
+                min-height: 270px;
+            }
+
+            .meeting-hero h2 {
+                font-size: 30px;
+            }
+
+            .meeting-intro {
+                padding: 45px 20px;
+            }
+
+            .meeting-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .meeting-section {
+                padding: 40px 18px;
+            }
+
+            .participation-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-content">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+     <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+                <div>
+                    <h1>MACON COUNTY</h1>
+                    <p>NORTH CAROLINA</p>
+                </div>
+
+            </a>
+
+        </div>
+
+<nav class="main-nav"
+     aria-label="Main navigation"
+     style="background-color: #14213D;">
+
+    <a href="index.html">Home</a>
+
+    <!-- GOVERNMENT DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="government.html">Government</a>
+
+        <div class="dropdown-menu">
+            <a href="government.html">Government Home</a>
+            <a href="county-overview.html">County Overview</a>
+            <a href="meetings.html">Meetings</a>
+            <a href="public-records.html">Public Records</a>
+        </div>
+    </div>
+
+    <!-- DEPARTMENTS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="departments.html">Departments</a>
+
+        <div class="dropdown-menu">
+            <a href="departments.html">Departments Home</a>
+            <a href="county-operations.html">County Operations</a>
+        </div>
+    </div>
+
+    <!-- COUNTY SERVICES DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="services.html">County Services</a>
+
+        <div class="dropdown-menu">
+            <a href="services.html">County Services Home</a>
+            <a href="county-operations.html">County Operations</a>
+            <a href="public-records.html">Public Records</a>
+        </div>
+    </div>
+
+    <!-- RESIDENTS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="residents.html">Residents</a>
+
+        <div class="dropdown-menu">
+            <a href="residents.html">Residents Home</a>
+            <a href="resident-resources.html">Resident Resources</a>
+        </div>
+    </div>
+
+    <!-- BUSINESS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="business.html">Business</a>
+
+        <div class="dropdown-menu">
+            <a href="business.html">Business Home</a>
+            <a href="business-resources.html">Business Resources</a>
+        </div>
+    </div>
+
+</nav>
+
+    </header>
+
+    <main>
+
+        <section class="meeting-hero">
+
+            <p class="eyebrow">MACON COUNTY GOVERNMENT</p>
+
+            <h2>Meeting Information</h2>
+
+            <p>
+                Stay informed about county meetings,
+                public discussions, agendas, and decisions.
+            </p>
+
+        </section>
+
+        <section class="meeting-intro">
+
+            <div class="content-layout">
+
+                <div>
+
+                    <p class="eyebrow">STAY INFORMED</p>
+
+                    <h2>County Meetings and Public Information</h2>
+
+                    <p>
+                        Public meetings provide valuable opportunities
+                        for residents to learn about county matters,
+                        follow local decisions, and stay connected
+                        with their local government. These meetings
+                        help keep the community informed about
+                        important discussions, ongoing projects,
+                        and issues that may affect the future
+                        of Macon County.
+                    </p>
+
+                    <p>
+                        Macon County provides meeting schedules,
+                        agendas, minutes, and other public meeting
+                        information through its official website.
+                        Residents can use these resources to review
+                        upcoming meetings, learn about topics being
+                        discussed, and stay up to date on decisions
+                        made by county officials.
+                    </p>
+
+                    <p>
+                        Residents are encouraged to review meeting
+                        information before attending to become
+                        familiar with scheduled discussions and
+                        important updates. Staying informed and
+                        involved helps strengthen community
+                        connections and encourages greater public
+                        awareness of local government activities.
+                    </p>
+
+                </div>
+
+                <div class="meeting-highlight">
+
+                    <p class="eyebrow">
+                        REGULAR COMMISSIONERS MEETINGS
+                    </p>
+
+                    <h3>Board of Commissioners</h3>
+
+                    <p><strong>Time:</strong> 6:00 PM</p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        Commissioners Boardroom, third floor
+                        of the Macon County Courthouse.
+                    </p>
+
+                    <p>
+                        5 West Main Street, Franklin, NC 28734
+                    </p>
+
+                    <a>
+                        View Official Meeting Schedule →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <section class="participation-section">
+
+                <p class="eyebrow">GET INVOLVED</p>
+
+                <h2>Participating in Public Meetings</h2>
+
+                <p>
+                    Community participation helps residents stay
+                    informed and share their perspectives on
+                    local government matters. Public involvement
+                    provides an opportunity to learn more about
+                    county decisions and understand how local
+                    government serves the community.
+                </p>
+
+                <div class="participation-grid">
+
+                    <div class="participation-box">
+
+                        <h3>Attend a Meeting</h3>
+
+                        <p>
+                            Residents can attend public meetings
+                            to listen to discussions and learn
+                            about matters affecting Macon County.
+                            Attending meetings is a helpful way
+                            to understand local projects,
+                            community concerns, and county
+                            government activities.
+                        </p>
+
+                        <p>
+                            Check the official meeting schedule
+                            for updated dates, times, and locations
+                            before planning your visit.
+                        </p>
+
+                    </div>
+
+                    <div class="participation-box">
+
+                        <h3>Public Comment</h3>
+
+                        <p>
+                            Public comment opportunities allow
+                            residents to share their thoughts
+                            during designated portions of
+                            qualifying meetings. These opportunities
+                            help community members express their
+                            perspectives on matters that affect
+                            local residents.
+                        </p>
+
+                        <p>
+                            Review the county's current participation
+                            requirements and meeting guidelines
+                            before attending.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="meeting-note">
+
+                    <h3>Important Meeting Information</h3>
+
+                    <p>
+                        Meeting dates, times, and locations may
+                        change. Special meetings and continued
+                        sessions may also be scheduled depending
+                        on county business and other public matters.
+                    </p>
+
+                    <p>
+                        Always consult the official county meeting
+                        schedule for the latest information and
+                        any announcements regarding upcoming
+                        public meetings.
+                    </p>
+
+                    <a class="button">
+                        Official Meeting Information
+                    </a>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <h2>MACON COUNTY</h2>
+
+        <p>North Carolina</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="government.html">Government</a>
+            <a href="departments.html">Departments</a>
+            <a href="services.html">Services</a>
+            <a href="residents.html">Residents</a>
+            <a href="business.html">Business</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Macon County Website Redesign Concept.
+            Created by Blue Ridge Web Design Studio.
+        </p>
+
+    </footer>
+
+</body>
+</html>

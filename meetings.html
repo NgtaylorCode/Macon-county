@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meetings | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* MEETINGS HERO */
+
+        .government-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(27, 42, 74, 0.70),
+                    rgba(27, 42, 74, 0.70)
+                ),
+                url("images/departments-mountains.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .government-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .government-hero h2 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: white;
+        }
+
+        .government-hero p:last-child {
+            max-width: 650px;
+        }
+
+
+        /* MEETINGS INTRODUCTION */
+
+        .government-intro {
+            padding: 65px 30px;
+        }
+
+        .government-intro .content-layout {
+            max-width: 1050px;
+            margin: auto;
+            gap: 45px;
+        }
+
+        .government-intro .eyebrow {
+            margin-bottom: 12px;
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 650px) {
+
+            .government-hero {
+                min-height: 270px;
+            }
+
+            .government-hero h2 {
+                font-size: 30px;
+            }
+
+            .government-intro {
+                padding: 45px 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+            <div>
+                <h1>MACON COUNTY</h1>
+                <p>NORTH CAROLINA</p>
+            </div>
+
+        </a>
+
+    </div>
+
+
+<nav class="main-nav"
+     aria-label="Main navigation"
+     style="background-color: #14213D;">
+
+    <a href="index.html">Home</a>
+
+    <!-- GOVERNMENT DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="government.html">Government</a>
+
+        <div class="dropdown-menu">
+            <a href="government.html">Government Home</a>
+            <a href="county-overview.html">County Overview</a>
+            <a href="meetings.html">Meetings</a>
+            <a href="public-records.html">Public Records</a>
+        </div>
+    </div>
+
+    <!-- DEPARTMENTS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="departments.html">Departments</a>
+
+        <div class="dropdown-menu">
+            <a href="departments.html">Departments Home</a>
+            <a href="county-operations.html">County Operations</a>
+        </div>
+    </div>
+
+    <!-- COUNTY SERVICES DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="services.html">County Services</a>
+
+        <div class="dropdown-menu">
+            <a href="services.html">County Services Home</a>
+            <a href="county-operations.html">County Operations</a>
+            <a href="public-records.html">Public Records</a>
+        </div>
+    </div>
+
+    <!-- RESIDENTS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="residents.html">Residents</a>
+
+        <div class="dropdown-menu">
+            <a href="residents.html">Residents Home</a>
+            <a href="resident-resources.html">Resident Resources</a>
+        </div>
+    </div>
+
+    <!-- BUSINESS DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="business.html">Business</a>
+
+        <div class="dropdown-menu">
+            <a href="business.html">Business Home</a>
+            <a href="business-resources.html">Business Resources</a>
+        </div>
+    </div>
+
+</nav>
+
+</header>
+
+
+<main>
+
+    <!-- MEETINGS HERO -->
+
+    <section class="government-hero">
+
+        <p class="eyebrow">MACON COUNTY</p>
+
+        <h2>Public Meetings</h2>
+
+        <p>
+            Stay informed about county meetings and public information.
+        </p>
+
+    </section>
+
+
+    <!-- MEETINGS INTRODUCTION -->
+
+    <section class="section government-intro">
+
+        <div class="content-layout">
+
+            <div>
+
+                <p class="eyebrow">STAY INFORMED</p>
+
+                <h2>County Meetings and Public Information</h2>
+
+                <p>
+                    Public meetings provide residents with an opportunity
+                    to stay informed about county government and matters
+                    affecting the community. These meetings allow local
+                    officials to discuss county business and public issues.
+                </p>
+
+                <p>
+                    Meeting agendas outline topics scheduled for discussion,
+                    while meeting minutes provide a record of meeting
+                    proceedings and actions taken.
+                </p>
+
+            </div>
+
+            <div class="side-highlight">
+
+                <h3>Board of Commissioners</h3>
+
+                <p>
+                    The Board of Commissioners conducts county business
+                    through public meetings and discussions. Residents
+                    can follow county matters through available meeting
+                    information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Macon County Website Redesign Concept.
+        Created by Blue Ridge Web Design Studio.
+    </p>
+
+</footer>
+
+</body>
+</html>
